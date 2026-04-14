@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jerome Engineering Feats Map</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Bebas+Neue&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="">
+    <link rel="stylesheet" href="/style.css">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script defer src="/app.js"></script>
+</head>
+<body>
+<div class="backdrop"></div>
+<div class="page">
+    <header class="hero">
+        <p class="kicker">Jerome, Arizona</p>
+        <h1>Engineering Feats Interactive Map</h1>
+        <p class="subtitle">
+            Explore the mines, transport links, water systems, and civic projects that powered Jerome's rise.
+        </p>
+        <div class="control-block">
+            <label for="yearSlider">Display feats up to year <span id="yearValue">1950</span></label>
+            <input id="yearSlider" type="range" min="1880" max="1950" value="1950" step="1">
+            <div id="typeFilters" class="type-filters"></div>
+        </div>
+    </header>
+
+    <main class="layout">
+        <section class="map-wrap">
+            <div id="map" aria-label="Map of Jerome engineering feats"></div>
+        </section>
+        <aside class="panel">
+            <h2>Feats In View</h2>
+            <ul id="featList"></ul>
+        </aside>
+    </main>
+
+    <section class="gallery-panel">
+        <h2>Feat Gallery</h2>
+        <p class="gallery-subtitle">Select a feat from the map or list to view it in full detail here.</p>
+        <div id="featGallery" class="feat-gallery"></div>
+    </section>
+</div>
+</body>
+</html>
